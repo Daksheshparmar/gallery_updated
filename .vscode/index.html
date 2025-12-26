@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Template Gallery - Stage 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Template Gallery</h1>
+            <p class="subtitle">Browse our collection of professional templates</p>
+        </header>
+
+        <div class="search-container">
+            <input 
+                type="text" 
+                id="searchInput" 
+                placeholder="Search templates..." 
+                class="search-input"
+            >
+        </div>
+
+        <div id="loading" class="loading">Loading templates...</div>
+        <div id="error" class="error" style="display: none;"></div>
+
+        <div id="templateGrid" class="template-grid">
+            <!-- Templates will be loaded dynamically from database -->
+        </div>
+
+        <div id="noResults" class="no-results" style="display: none;">
+            No templates found matching your search.
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
